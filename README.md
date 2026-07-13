@@ -1,2 +1,2 @@
-# waiting-for-a-idea
+# waiting-for-a-idea !
 list down any new ideas
